@@ -1,1 +1,13 @@
+Please write your answers in a file called "answers.txt" with your name
+at the top in this repository. Please number each answer.
 
+1. What is faster to find an answer given the same graph, same start node, and same goal node: breadth-first search, depth-first search, or "it depends"? Explain why. 
+It depends because BFS checks one spot away from the start the two spots, and so on which could find the goal faster than DFS is the target is closer to the start. DFS goes to the furthest spot and works its way back and it could find the target faster than BFS if the target is far away from the start or it is on the path way that it takes to go to the furthest spot.
+
+2. What is the worst case (Big-O) runtime of breadth-first search? Explain why.
+O(V+E) because each vertex is added to the queue and removed only one time and the edge is checked numerous times
+3. Why would an adjacency matrix be less memory efficient than an adjacency list for storing a social graph of friends, like part of Facebook?
+An adjacency matrix needs a place for every pair that there is. Facebook is a very big social media platform and you are not going to have that many friends compared to the population and the adjacency list will only factor actual friends and would use less memory.
+
+4. Give an example of depth-first search in the real world (not on a computer).
+If you are playing man hunt and you are looking for someone you are going to look in every spot in the neighborhood including like backyards, bushes, etc.
